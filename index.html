@@ -535,7 +535,7 @@ html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,html[dir="rtl"] h4{lett
    radial-gradient(40% 30% at 50% 100%,rgba(201,164,92,.10),transparent 70%);
   filter:blur(20px);animation:aurora 14s ease-in-out infinite alternate}
 @keyframes aurora{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-3%,2%,0) scale(1.06)}}
-.hero-inner{z-index:2;padding-block:96px 110px}
+.hero-inner{z-index:2;padding:96px 22px 110px}
 .hero h1{font-weight:600;font-size:clamp(2.3rem,5.6vw,4.1rem);line-height:1.04;letter-spacing:-.03em}
 html[dir="rtl"] .hero h1{line-height:1.25;letter-spacing:0}
 .hero h1 .g{background:linear-gradient(100deg,#3BE08A 0%,var(--uae-green) 45%,#E9F7EF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -654,7 +654,7 @@ html[dir="rtl"] .section-title{letter-spacing:0}
 .reveal.in{filter:none}
 
 @media(max-width:900px){
-  .hero-inner{padding-block:56px 72px}
+  .hero-inner{padding:56px 22px 72px}
   .pos-art,html[dir="rtl"] .pos-art{transform:none}
 }
 @media(max-width:620px){
@@ -662,9 +662,18 @@ html[dir="rtl"] .section-title{letter-spacing:0}
   .mnav{top:67px}
   .section{padding:72px 0}
   .hero-copy{align-items:stretch}
+  .hero-inner{padding-inline:18px}
   .trust-line{align-self:flex-start}
 }
 @media(prefers-reduced-motion:reduce){.hero::after{animation:none}.reveal{filter:none}}
+/* nav fit fix: keep links on one line; switch to the menu button on medium screens */
+.nav a{white-space:nowrap}
+@media(max-width:1180px){
+  .nav{display:none}
+  .burger{display:flex}
+  .brand{margin-inline-start:auto}
+}
+
 </style>
 <div class="uae-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <!-- ================= HEADER ================= -->
